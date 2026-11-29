@@ -45,3 +45,34 @@ cd backend
 set PYTHONPATH=.
 pytest
 ```
+
+
+## Security Architecture
+
+The platform implements multiple security layers to improve the reliability and safety of enterprise document intelligence.
+
+### Guardrail Capabilities
+- **Prompt Injection Detection:** Detects potentially malicious instructions in user queries and retrieved content.
+- **PII Protection:** Identifies and protects sensitive personally identifiable information.
+- **Input Validation:** Validates incoming requests using Pydantic schemas.
+- **Output Validation:** Checks generated responses before returning them.
+- **Hallucination Checks:** Evaluates generated answers against retrieved context.
+
+### Retrieval Pipeline
+1. Multi-format document ingestion
+2. Text preprocessing and chunking
+3. Hybrid retrieval using BM25 and vector search
+4. Query rewriting
+5. Cross-encoder reranking
+6. Context-aware LLM generation
+7. Guardrail validation
+8. Final response generation
+
+### Evaluation
+RAGAS is used to evaluate retrieval and generation quality, including faithfulness, answer relevancy, and context precision.
+
+### Future Improvements
+- Role-based access control (RBAC)
+- Audit logging and monitoring
+- Advanced authentication
+- Production deployment and observability
