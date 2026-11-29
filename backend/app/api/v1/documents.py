@@ -1,4 +1,4 @@
-"""Document management endpoints."""
+"""Document management endpoints. """
 
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
@@ -12,7 +12,7 @@ from app.schemas.api import DeleteDocumentResponse, DocumentListResponse, Docume
 
 router = APIRouter(prefix="/documents", tags=["Documents"])
 
-
+#create a list Documents 
 @router.get("", response_model=DocumentListResponse)
 def list_documents(
     limit: int = 50,

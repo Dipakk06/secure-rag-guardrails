@@ -1,4 +1,4 @@
-"""Grounded answer generator using ChatOpenAI with extractive fallback."""
+"""Grounded answer generator using ChatOpenAI with extractive fallback. """
 
 from app.schemas.retrieval import RetrievedChunk
 

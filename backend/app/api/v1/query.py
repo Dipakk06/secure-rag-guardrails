@@ -1,4 +1,4 @@
-"""RAG query and SSE streaming endpoints."""
+"""RAG query and SSE streaming endpoints. """
 
 import json
 from fastapi import APIRouter, Depends
